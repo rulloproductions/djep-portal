@@ -2263,19 +2263,23 @@ overflow:hidden;
 	display:inline-block;
 }
 #djep-addsongimage a {
-	background: url('../images/musicrequests_addsong.png');
+    background: url('https://djep21.com/clients/images/musicrequests_addsong.png');
 }
-#djep-musicrequestsimage a{
-	background: url('../images/musicrequests.png');
+
+#djep-musicrequestsimage a {
+    background: url('https://djep21.com/clients/images/musicrequests.png');
 }
+
 #djep-specialsongsimage a {
-	background: url('../images/musicrequests_special.png');
+    background: url('https://djep21.com/clients/images/musicrequests_special.png');
 }
-#djep-printrequestsimage a{
-	background: url('../images/musicrequests_print.png');
+
+#djep-printrequestsimage a {
+    background: url('https://djep21.com/clients/images/musicrequests_print.png');
 }
-#djep-guestrequestsimage a{
-	background: url('../images/musicrequests_guests.png');
+
+#djep-guestrequestsimage a {
+    background: url('https://djep21.com/clients/images/musicrequests_guests.png');
 }
 
 .djep-apptdetails { 
