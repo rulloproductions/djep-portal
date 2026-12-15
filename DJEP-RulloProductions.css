@@ -2486,3 +2486,24 @@ input.djep-input:not([type=checkbox]):not([type=radio]),select.djep-select,texta
 #djep-guestrequestsimage a {
     background: url('../images/musicrequests_guests.png');
 }
+/* Fix Manage Music Image Paths */
+
+#djep-addsongimage a {
+    background-image: url('https://djep21.com/clients/images/musicrequests_addsong.png') !important;
+}
+
+#djep-musicrequestsimage a {
+    background-image: url('https://djep21.com/clients/images/musicrequests.png') !important;
+}
+
+#djep-specialsongsimage a {
+    background-image: url('https://djep21.com/clients/images/musicrequests_special.png') !important;
+}
+
+#djep-printrequestsimage a {
+    background-image: url('https://djep21.com/clients/images/musicrequests_print.png') !important;
+}
+
+#djep-guestrequestsimage a {
+    background-image: url('https://djep21.com/clients/images/musicrequests_guests.png') !important;
+}
