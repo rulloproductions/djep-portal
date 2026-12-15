@@ -2455,3 +2455,34 @@ body.djep-body :focus-visible {outline:2px solid #795C28; outline-offset:2px;}
 input.djep-input:not([type=checkbox]):not([type=radio]),select.djep-select,textarea.djep-textarea {font-size:16px;}
 .djepm-content {margin:8px!important;}
 }
+/* Restore Original Manage Music Buttons */
+
+#djep-addsongimage a,
+#djep-musicrequestsimage a,
+#djep-specialsongsimage a,
+#djep-printrequestsimage a,
+#djep-guestrequestsimage a {
+    height: 150px;
+    width: 150px;
+    display: inline-block;
+}
+
+#djep-addsongimage a {
+    background: url('../images/musicrequests_addsong.png');
+}
+
+#djep-musicrequestsimage a {
+    background: url('../images/musicrequests.png');
+}
+
+#djep-specialsongsimage a {
+    background: url('../images/musicrequests_special.png');
+}
+
+#djep-printrequestsimage a {
+    background: url('../images/musicrequests_print.png');
+}
+
+#djep-guestrequestsimage a {
+    background: url('../images/musicrequests_guests.png');
+}
